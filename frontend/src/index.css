@@ -1,0 +1,147 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 222 38% 97%;
+    --foreground: 224 45% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 224 45% 11%;
+    --muted: 220 26% 93%;
+    --muted-foreground: 220 15% 42%;
+    --border: 220 24% 87%;
+    --primary: 263 82% 55%;
+    --primary-foreground: 0 0% 100%;
+    --destructive: 350 84% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --accent-from: #7c3aed;
+    --accent-to: #06b6d4;
+    --accent-glow: rgba(139, 92, 246, 0.14);
+  }
+
+  .dark {
+    --background: 230 48% 4.5%;
+    --foreground: 214 35% 96%;
+    --card: 228 40% 7.5%;
+    --card-foreground: 214 35% 96%;
+    --muted: 226 30% 13%;
+    --muted-foreground: 218 20% 66%;
+    --border: 226 26% 16%;
+    --primary: 263 88% 66%;
+    --primary-foreground: 230 48% 6%;
+    --destructive: 350 84% 58%;
+    --destructive-foreground: 210 40% 98%;
+    --accent-from: #8b5cf6;
+    --accent-to: #06b6d4;
+    --accent-glow: rgba(139, 92, 246, 0.2);
+  }
+
+  [data-accent="emerald"] {
+    --primary: 160 84% 45%;
+    --accent-from: #10b981;
+    --accent-to: #14b8a6;
+    --accent-glow: rgba(16, 185, 129, 0.19);
+  }
+
+  [data-accent="cyan"] {
+    --primary: 193 92% 50%;
+    --accent-from: #06b6d4;
+    --accent-to: #3b82f6;
+    --accent-glow: rgba(6, 182, 212, 0.19);
+  }
+
+  [data-accent="crimson"] {
+    --primary: 347 86% 60%;
+    --accent-from: #f43f5e;
+    --accent-to: #fb923c;
+    --accent-glow: rgba(244, 63, 94, 0.19);
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    background-image:
+      radial-gradient(ellipse 80% 45% at 50% -15%, rgba(124, 58, 237, 0.06), transparent),
+      linear-gradient(to right, rgba(15, 23, 42, 0.025) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(15, 23, 42, 0.025) 1px, transparent 1px);
+    background-size: 100% 100%, 40px 40px, 40px 40px;
+  }
+
+  .dark body {
+    background-image:
+      radial-gradient(ellipse 85% 45% at 50% -12%, var(--accent-glow), transparent),
+      radial-gradient(ellipse 55% 40% at 92% 12%, rgba(6, 182, 212, 0.1), transparent),
+      radial-gradient(ellipse 40% 30% at 10% 85%, rgba(139, 92, 246, 0.07), transparent),
+      linear-gradient(to right, rgba(148, 163, 184, 0.03) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(148, 163, 184, 0.03) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 100% 100%, 38px 38px, 38px 38px;
+  }
+
+  h1, h2, .font-display {
+    font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+}
+
+.vg-gradient-btn {
+  background-image: linear-gradient(135deg, var(--accent-from), var(--accent-to));
+}
+
+.vg-accent-bar {
+  background-image: linear-gradient(90deg, var(--accent-from), var(--accent-to));
+}
+
+.vg-gradient-text {
+  background-image: linear-gradient(135deg, #ffffff 15%, var(--accent-to) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.vg-card-surface {
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.05),
+    0 12px 30px -16px rgba(15, 23, 42, 0.25);
+}
+
+.dark .vg-card-surface {
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.06),
+    0 16px 40px -18px rgba(0, 0, 0, 0.72);
+}
+
+@keyframes vgPulseGlow {
+  0%, 100% {
+    opacity: 0.75;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+.vg-pulse-glow {
+  animation: vgPulseGlow 2.8s ease-in-out infinite;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.45);
+}

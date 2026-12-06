@@ -1,0 +1,14 @@
+{
+  "name": "voiceguard-ai",
+  "private": true,
+  "version": "1.0.0",
+  "description": "VoiceGuard AI — AI Voice Agent Safety & Invariant Verification Platform",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "node scripts/dev.mjs --backend-only",
+    "build": "npm --prefix frontend run build",
+    "test": "node scripts/run_all_tests.mjs",
+    "test:frontend": "CI=true npm --prefix frontend test"
+  }
+}
