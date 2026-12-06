@@ -3,7 +3,7 @@
 **Candidate Name:** Prince Kumar  
 **Institution & Roll Identifier:** VIT Vellore | 23BCI0145  
 **GitHub Repository Link:** https://github.com/pkvit27/VoiceGuard-AI  
-**Target Commit Hash:** [PASTE FINAL IMPLEMENTATION COMMIT HASH]
+**Target Commit Hash:** e347b97e2c1bd731cc54d104a6e111004370dc64
 
 ## 1. Problem Definition
 
