@@ -1,4 +1,4 @@
-# [Problem Number] — AI Voice Agent Safety & Invariant Verification (VoiceGuard AI)
+# 4 — AI Voice Agent Safety & Invariant Verification (VoiceGuard AI)
 
 **Candidate Name:** Prince Kumar  
 **Institution & Roll Identifier:** VIT Vellore | 23BCI0145  
